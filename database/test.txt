@@ -1,0 +1,51 @@
+ДЛЯ ОТКРЫТЫХ АУКЦИОНОВ:
+
+Сумма закупки  ХШМ  - price_plan(поле есть)
+
+% суммы закупки ХШМ - from_total_price(переименовать в from_total_price_plan)
+
+Сумма закупки  ХШМ-Footberg - price_plan_footberg(добавить)
+
+Сумма закупки  ХШМ-НЕ-Footberg - price_plan_not_footberg(добавить)
+
+Кол-во ХШМ - filament_count(переименовать в filament_count_plan)
+
+Кол-во ХШМ в штуках - filament_unit_count_plan(добавить)
+
+Кол-во всех товаров (и ХШМ и не-ХШМ) total_count_plan(добавить)
+
+% закупки ХШМ - from_total_quantity(переименовать в from_total_quantity_plan)
+
+Кол-во ХШМ- Footberg - filament_count_footberg_plan(добавить)
+
+Кол-во  ХШМ-НЕ-Footberg - filament_count_not_footberg_plan(добавить)
+
+
+
+ДЛЯ ЗАКРЫТЫХ АУКЦИОНОВ:
+
+
+
+Сумма закупки ХШМ - fact_price(переименовать price_fact)
+
+% суммы закупки ХШМ - from_total_price_fact(добавить)
+
+Сумма закупки ХШМ-Наш товар  - price_footberg_fact(добавить)
+
+Сумма закупки ХШМ-Не наш товар  - price_not_footberg_fact(добавить)
+
+Сумма закупки ХШМ-Товар РБ - price_BYN_fact(добавить)
+
+Кол-во ХШМ - quantity_fact(добавить)
+
+Кол-во ХШМ в штуках  - unit_quantity_fact(добавить)
+
+Кол-во всех продуктов (ХШМ и не-ХШМ) - total_quantity_fact(добавить)
+
+% закупки ХШМ -  from_total_quantity_fact(добавить)
+
+Кол-во ХШМ-Наш товар -  filament_count_footberg_fact(добавить)
+
+Кол-во  ХШМ-Не наш товар  -  filament_count_not_footberg_fact(добавить)
+
+Кол-во  ХШМ-Товар РБ -  filament_count_BYN_fact(добавить)
